@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>ListingFit</title>
-<meta name="description" content="ListingFit is a Chrome extension that turns one product photo into correctly sized files for Amazon, Etsy, eBay and Shopify, on your own computer."><link rel="icon" href="icon.png">
+<meta name="description" content="ListingFit turns one product photo into correctly sized files for Amazon, Etsy, eBay and Shopify, right in your browser. No install, no upload.">
+<meta property="og:title" content="ListingFit"><meta property="og:description" content="ListingFit turns one product photo into correctly sized files for Amazon, Etsy, eBay and Shopify, right in your browser. No install, no upload."><link rel="icon" href="icon.png">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;600;700&display=swap">
 <style>
+@font-face{font-family:'Familjen Grotesk';src:url(app/fonts/familjen.woff2) format('woff2');font-weight:400 700;font-display:swap}
 :root{color-scheme:light dark;--sweep:light-dark(#d5dae0,#182231);--panel:light-dark(#fff,#223044);--ink:light-dark(#16243a,#eef2f7);--soft:light-dark(#46546a,#b7c2d1);--blue:light-dark(#2347c4,#9db3ff)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--sweep);color:var(--ink);font:17px/1.55 'Familjen Grotesk',system-ui,sans-serif;overflow-x:clip}
@@ -24,8 +25,9 @@ footer{padding:28px 0 44px;color:var(--soft);font-size:15px}
 <header><div class="in"><b>ListingFit</b><a href="#price">Price</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="#help">Help</a></div></header>
 <main><div class="in">
 <h1>One product photo in. Every marketplace out.</h1>
-<p class="lead">ListingFit is a Chrome extension that makes a separate, correctly sized file for Amazon, Etsy, eBay and Shopify. Your photos never leave your computer.</p>
-<p class="soon">Coming soon to the Chrome Web Store.</p>
+<p class="lead">ListingFit makes a separate, correctly sized file for each marketplace from one product photo. It runs in your browser: no install, and your photos are never uploaded.</p>
+<p style="margin:22px 0 0"><a href="app/" style="display:inline-block;background:var(--blue);color:var(--panel);font-weight:600;text-decoration:none;padding:12px 22px;border-radius:8px">Open ListingFit</a></p>
+<p style="color:var(--soft);font-size:15px;margin-top:10px">Free for 5 photos at a time. Works on a laptop or desktop.</p>
 <div class="shots"><figure><img src="before.jpg" alt="A purple vase on an off-white background" width="760" height="900"><figcaption>The original photo: tall, on an off-white background</figcaption></figure>
 <figure><div class="frame"><img src="after.jpg" alt="The same vase centered on white in a square, with a soft shadow at its base" width="900" height="900"></div><figcaption>What ListingFit made for Amazon: square, on white, product at 85% of the frame</figcaption></figure></div>
 </div>
@@ -41,11 +43,13 @@ footer{padding:28px 0 44px;color:var(--soft);font-size:15px}
 </div></div></section>
 <section class="plain" id="price"><div class="in"><h2>Pay once, or don't</h2><div class="price">
 <div><strong>Free</strong><p>5 photos at a time, as often as you like, for all four marketplaces.</p></div>
-<div><strong>$19 once</strong><p>Pro has no photo limit and adds a size of your own. No subscription. Planned price at launch.</p></div></div>
-<p style="margin-top:26px"><b>What it won't do:</b> cut a product out of a busy background, or remove wide or uneven shadows. It flags photos where grey may be left, so you can check them. It also can't open HEIC photos. Export those as JPG first.</p>
+<div><strong>$19 once</strong><p>Pro has no photo limit and adds a size of your own. No subscription.</p></div></div>
+<p style="margin-top:26px">One Pro key works in up to 3 browsers. You can free one from the customer portal linked in your Polar receipt email.</p>
+<p style="margin-top:14px"><b>What it won't do:</b> cut a product out of a busy background, or remove wide or uneven shadows. It flags photos where grey may be left, so you can check them. It also can't open HEIC photos. Export those as JPG first.</p>
 <p>Photos of the vases: Cooper Hewitt, Smithsonian Design Museum, CC0. The museum is not connected with ListingFit.</p></div></section>
 <section class="band" id="help"><div class="in"><h2>Help and refunds</h2>
 <p>Something not working, or a question before you buy? <a href="https://github.com/listing-fit-app/listingfit/issues">Write to us on GitHub</a>. Anyone can read what you post there, so leave out your license key and payment details.</p>
-<p>For a refund, or anything private about an order, reply to the receipt email you got from Polar. If Pro doesn't work for you, ask within 14 days for a full refund.</p></div></section></main>
+<p>For a refund, or anything private about an order, reply to the receipt email you got from Polar. If Pro doesn't work for you, ask within 14 days for a full refund.</p>
+<p>Moved to a new browser or cleared your browser data? Free an activation from the customer portal linked in your Polar receipt email, then enter your key again.</p></div></section></main>
 <footer><div class="in">ListingFit is not affiliated with Amazon, Etsy, eBay or Shopify. Marketplace rules change, so check the current rules before you upload.<br><a href="privacy.html">Privacy policy</a> &nbsp; <a href="terms.html">Terms</a></div></footer>
 </body></html>

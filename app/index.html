@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ListingFit — Product Photo Resizer for Marketplaces</title>
+<meta name="description" content="Turn one product photo into listing-ready files for Amazon, Etsy, eBay and Shopify. Runs in your browser on your own computer. No uploads.">
+<meta name="theme-color" content="#d5dae0">
+<link rel="icon" type="image/png" href="icons/48.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <img src="icons/48.png" alt="" width="32" height="32">
+  <h1>ListingFit</h1>
+  <p>Your photos stay on this computer.</p>
+  <button id="open-pro" class="quiet" hidden>Get Pro</button>
+</header>
+
+<div class="bench">
+  <form id="settings" aria-label="Settings">
+    <fieldset>
+      <legend>Make files for</legend>
+      <div id="markets"></div>
+    </fieldset>
+
+    <fieldset id="custom-box">
+      <legend>Your own size</legend>
+      <label class="check"><input type="checkbox" id="custom-on"> <span>Add a custom size</span></label>
+      <div class="pair" id="custom-fields" hidden>
+        <label>Longest side <span class="unit"><input type="number" id="custom-size" min="100" max="5000" value="1200"> px</span></label>
+        <label>Product fills <span class="unit"><input type="number" id="custom-fill" min="50" max="100" value="90"> %</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Adjust</legend>
+      <label class="check"><input type="checkbox" id="whiten" checked> <span>Clean light backgrounds to white
+        <small>Turn this off if a white product loses its edge.</small></span></label>
+      <label class="check"><input type="checkbox" id="limit-on"> <span>Keep every file under a size</span></label>
+      <label class="unit indent" id="limit-fields" hidden><input type="number" id="limit" min="20" max="5000" value="500" aria-label="Largest file size in KB"> KB</label>
+    </fieldset>
+  </form>
+
+  <main>
+    <label id="drop" tabindex="0">
+      <input type="file" id="files" accept="image/*,.heic,.heif" multiple tabindex="-1">
+      <span class="frame" aria-hidden="true"><i></i></span>
+      <strong>Drop product photos here</strong>
+      <span id="drop-hint">or click to choose them</span>
+    </label>
+
+    <p id="notice" role="status"></p>
+
+    <section id="results" hidden aria-label="Results">
+      <div class="bar">
+        <p id="summary" role="status"></p>
+        <button id="clear" class="quiet">Clear all</button>
+        <button id="zip">Download ZIP</button>
+      </div>
+      <ol id="rows"></ol>
+    </section>
+  </main>
+</div>
+
+<dialog id="pro" aria-labelledby="pro-title">
+  <h2 id="pro-title">ListingFit Pro</h2>
+  <div id="pro-buy">
+    <p>Free handles <span class="free-count"></span> photos at a time, as often as you like. Pro removes that limit and adds your own size. It costs $19 once.</p>
+    <p class="fine">Pro includes 3 activations. Unlocking on another browser or device, clearing site data, using a private window, or opening the site on a different domain each uses one. You can free an activation any time from the customer portal link in your Polar receipt email.</p>
+    <a id="buy" class="button" target="_blank" rel="noopener">Buy Pro for $19</a>
+    <form id="activate">
+      <label for="key">Already bought it? Paste your license key</label>
+      <div class="join"><input id="key" autocomplete="off" spellcheck="false"><button>Unlock Pro</button></div>
+    </form>
+  </div>
+  <div id="pro-owned" hidden>
+    <p>Pro is unlocked on this browser.</p>
+    <p class="fine">Pro includes 3 activations. Switching browsers, clearing site data, using a private window, or changing the domain uses another one. Removing this slot frees it for another browser or device — do that here first, then paste your key there. You can also deactivate devices from the customer portal link in your Polar receipt email.</p>
+    <button id="deactivate" class="quiet">Remove from this browser</button>
+  </div>
+  <p id="pro-message" role="alert"></p>
+  <button id="close-pro" class="quiet">Close</button>
+</dialog>
+
+<footer class="note">
+  <p>ListingFit works in your browser: your photos are processed on this device and never uploaded. When you activate or verify Pro, the app contacts Polar's license service. The hosting provider may record standard access logs (such as IP address, browser type and time of visit). <a href="../privacy.html">Privacy notice</a> · <a href="../terms.html">Refund policy</a> · <a href="../">About ListingFit</a></p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
